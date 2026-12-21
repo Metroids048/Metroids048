@@ -2,13 +2,15 @@
 
 我做企业 AI 应用和创作工具，喜欢从交付物倒推产品怎么设计。比如，一条校园导览路线，第一次来的人能不能沿着箭头走到实验室？一份从附件起草的公文，经办人能不能接着改、套版、送审？
 
-**[产品作品集](https://metroids048.github.io/pm-ai-portfolio-showcase/)**　·　**[在线漫游校园](https://metroids048.github.io/panorama-tour-examples/agrilab.html)**　·　[关于我](https://metroids048.github.io/pm-ai-portfolio-showcase/about.html)
+**[产品作品集](https://metroids048.github.io/pm-ai-portfolio-showcase/)**　·　[公开项目目录](https://github.com/Metroids048/pm-ai-portfolio-showcase#公开项目)　·　[关于我](https://metroids048.github.io/pm-ai-portfolio-showcase/about.html)
 
-## 从白色岗亭走到 AgriLab
+## 两个可以直接玩的项目
 
-[打开这段全景导览](https://metroids048.github.io/panorama-tour-examples/agrilab.html)，在起点转动画面，找到浅黄色住宅旁的小路，沿箭头前进。制作这条路线时，除了把照片拼起来，还要让人在每一站看得出刚从哪里来、下一步往哪里走。
+<a href="https://metroids048.github.io/panorama-tour-examples/agrilab.html"><img src="https://raw.githubusercontent.com/Metroids048/pm-ai-portfolio-showcase/main/assets/openagent/pano-agrilab.webp" width="61%" alt="校园导览起点，点击进入白色岗亭旁的第一站"></a> <a href="https://metroids048.github.io/pm-ai-portfolio-showcase/assets/openagent/berlin.html"><img src="https://raw.githubusercontent.com/Metroids048/pm-ai-portfolio-showcase/main/assets/openagent/berlin-3d.webp" width="36.4%" alt="柏林勃兰登堡门，点击旋转这张立体明信片"></a>
 
-[导览生成器](https://github.com/Metroids048/panorama-tour-agent) · [示例与加载优化](https://github.com/Metroids048/panorama-tour-examples)
+**[校园全景导览](https://metroids048.github.io/panorama-tour-examples/agrilab.html)**　从白色岗亭出发，沿箭头穿过林道，走到 AgriLab。23 个站点串成一条路线。[查看生成器](https://github.com/Metroids048/panorama-tour-agent)
+
+**[柏林立体明信片](https://metroids048.github.io/pm-ai-portfolio-showcase/assets/openagent/berlin.html)**　转到侧面，看勃兰登堡门的柱廊和通道。试着切换季节，看看同一个广场在冬天的样子。
 
 ## 代表项目
 
