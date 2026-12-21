@@ -6,7 +6,7 @@
 
 ## 两个可以直接玩的项目
 
-<a href="https://metroids048.github.io/panorama-tour-examples/agrilab.html"><img src="https://raw.githubusercontent.com/Metroids048/pm-ai-portfolio-showcase/main/assets/openagent/pano-agrilab.webp" width="61%" alt="校园导览起点，点击进入白色岗亭旁的第一站"></a> <a href="https://metroids048.github.io/pm-ai-portfolio-showcase/assets/openagent/berlin.html"><img src="https://raw.githubusercontent.com/Metroids048/pm-ai-portfolio-showcase/main/assets/openagent/berlin-3d.webp" width="36.4%" alt="柏林勃兰登堡门，点击旋转这张立体明信片"></a>
+<a href="https://metroids048.github.io/panorama-tour-examples/agrilab.html"><img src="https://metroids048.github.io/pm-ai-portfolio-showcase/assets/openagent/pano-agrilab.webp" width="61%" alt="校园导览起点，点击进入白色岗亭旁的第一站"></a> <a href="https://metroids048.github.io/pm-ai-portfolio-showcase/assets/openagent/berlin.html"><img src="https://metroids048.github.io/pm-ai-portfolio-showcase/assets/openagent/berlin-3d.webp" width="36.4%" alt="柏林勃兰登堡门，点击旋转这张立体明信片"></a>
 
 **[校园全景导览](https://metroids048.github.io/panorama-tour-examples/agrilab.html)**　从白色岗亭出发，沿箭头穿过林道，走到 AgriLab。23 个站点串成一条路线。[查看生成器](https://github.com/Metroids048/panorama-tour-agent)
 
